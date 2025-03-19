@@ -8,7 +8,6 @@ void main() {
 class MamaHealthApp extends StatelessWidget {
   const MamaHealthApp({super.key});
 
-  // This widget is the root of your application.
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
