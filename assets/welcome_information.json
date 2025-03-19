@@ -1,0 +1,22 @@
+[
+  {
+    "information": "Welcome to Mama Health, your trusted partner for a safe and healthy pregnancy journey.",
+    "illustration": "assets/illustrations/pregnant_woman.png",
+    "title": "Mama Health"
+  },
+  {
+    "information": "Tracking Tools",
+    "illustration": "assets/illustrations/pregnancy_scan.png",
+    "title": "Custom tracking tools to help you monitor your pregnancy progress, including weight tracking, and nutrition."
+  },
+  {
+    "information": "Education Resources",
+    "illustration": "assets/illustrations/test_instrument.png",
+    "title": "Access educational resources to help you learn about maternal health, including articles, videos, and conversational AI."
+  },
+  {
+    "information": "Community Support",
+    "illustration": "assets/illustrations/baby_support.png",
+    "title": "Community support feature to help you connect with other users, share experiences, and receive support."
+  }
+]

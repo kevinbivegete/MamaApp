@@ -1,0 +1,23 @@
+[
+  {
+    "question": "Is this your first pregnancy?",
+    "options": [
+      "Yes", "No"
+    ],
+    "illustration": "assets/illustrations/family.png"
+  },
+  {
+    "question": "What best describes your situation?",
+    "options": [
+      "Married/Partner", "Single", "Other"
+    ],
+    "illustration": "assets/illustrations/dark_skin_pregnant_woman.png"
+  },
+  {
+    "question": "What matters most to you now?",
+    "options": [
+      "Understanding Pregnancy", "Staying Healthy & Fit", "Other"
+    ],
+    "illustration": "assets/illustrations/exercising.png"
+  }
+]
