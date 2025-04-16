@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:mama_app/config/theme/app_theme.dart';
+import 'package:mama_app/routing/router.dart';
 
 void main() {
   runApp(const MamaHealthApp());
@@ -10,57 +11,113 @@ class MamaHealthApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return MaterialApp(
+    return MaterialApp.router(
       title: 'Mama Health App',
       theme: TAppTheme.lightTheme,
-      home: const MyHomePage(title: 'Mama Health App'),
+      routerConfig: router(),
     );
   }
 }
 
-class MyHomePage extends StatefulWidget {
-  const MyHomePage({super.key, required this.title});
-  final String title;
 
-  @override
-  State<MyHomePage> createState() => _MyHomePageState();
-}
 
-class _MyHomePageState extends State<MyHomePage> {
-  int _counter = 0;
 
-  void _incrementCounter() {
-    setState(() {
-      _counter++;
-    });
-  }
-
-  @override
-  Widget build(BuildContext context) {
-    return Scaffold(
-      appBar: AppBar(
-        backgroundColor: Theme.of(context).colorScheme.primary,
-        title: Text(widget.title),
-      ),
-      body: Center(
-        child: Column(
-          mainAxisAlignment: MainAxisAlignment.center,
-          children: <Widget>[
-            const Text(
-              'You have pushed the button this many times:',
-            ),
-            Text(
-              '$_counter',
-              style: Theme.of(context).textTheme.headlineMedium,
-            ),
-          ],
-        ),
-      ),
-      floatingActionButton: FloatingActionButton(
-        onPressed: _incrementCounter,
-        tooltip: 'Increment',
-        child: const Icon(Icons.add),
-      ), // This trailing comma makes auto-formatting nicer for build methods.
-    );
-  }
-}
+// import 'package:flutter/material.dart';
+// import 'package:go_router/go_router.dart';
+// import 'package:mama_app/routing/router.dart';
+// import 'package:mama_app/routing/routes.dart';
+// import 'package:mama_app/ui/onboarding_questionnaire/onboarding_questionnaire_view.dart';
+// import 'package:mama_app/ui/welcome_page/welcome_page_view.dart';
+//
+// final GlobalKey<NavigatorState> _rootNavigatorKey =
+// GlobalKey<NavigatorState>(debugLabel: 'root');
+// final GlobalKey<NavigatorState> _sectionANavigatorKey =
+// GlobalKey<NavigatorState>(debugLabel: 'sectionANav');
+//
+//
+// void main() {
+//   runApp(NestedTabNavigationExampleApp());
+// }
+//
+// class NestedTabNavigationExampleApp extends StatelessWidget {
+//   NestedTabNavigationExampleApp({super.key});
+//
+//
+//   final GoRouter _router =  GoRouter(
+//     navigatorKey: _rootNavigatorKey,
+//     initialLocation: Routes.welcome,
+//     debugLogDiagnostics: true,
+//     // redirect: _redirect,
+//     routes: <RouteBase>[
+//       GoRoute(
+//         path: Routes.welcome,
+//         builder: (context, state) => WelcomePageView(),
+//       ),
+//       GoRoute(
+//         path: Routes.login,
+//         builder: (context, state) => const Text("Login Screen"),
+//       ),
+//       GoRoute(
+//         path: Routes.onboardingQuestionnaire,
+//         builder: (context, state) => OnboardingQuestionnaireView(),
+//       ),
+//
+//       StatefulShellRoute.indexedStack(
+//         builder: (BuildContext context, GoRouterState state,
+//             StatefulNavigationShell navigationShell) {
+//           return ScaffoldWithNavBar(navigationShell: navigationShell);
+//         },
+//         branches: <StatefulShellBranch>[
+//           StatefulShellBranch(
+//             navigatorKey: _sectionANavigatorKey,
+//             routes: <RouteBase>[
+//               GoRoute(
+//                 path: Routes.dashboardPage,
+//                 builder: (BuildContext context, GoRouterState state) =>
+//                     DashboardPage(),
+//               ),
+//             ],
+//           ),
+//           StatefulShellBranch(
+//             routes: <RouteBase>[
+//               GoRoute(
+//                 path: Routes.toolsPage,
+//                 builder: (BuildContext context, GoRouterState state) =>
+//                     ToolsPage(),
+//               ),
+//             ],
+//           ),
+//           StatefulShellBranch(
+//             routes: <RouteBase>[
+//               GoRoute(
+//                 path: Routes.articlesPage,
+//                 builder: ( context,  state) =>
+//                     ArticlesPage(),
+//               ),
+//             ],
+//           ),
+//           StatefulShellBranch(
+//             routes: <RouteBase>[
+//               GoRoute(
+//                 path: Routes.chatPage,
+//                 builder: ( context,  state) =>
+//                     ChatPage(),
+//               ),
+//             ],
+//           ),
+//         ],
+//       ),
+//     ],
+//   );
+//
+//   @override
+//   Widget build(BuildContext context) {
+//     return MaterialApp.router(
+//       title: 'Flutter Demo',
+//       theme: ThemeData(
+//         primarySwatch: Colors.blue,
+//       ),
+//       routerConfig: _router,
+//     );
+//   }
+// }
